@@ -1,0 +1,40 @@
+# OS
+.DS_Store
+
+# Java
+*.class
+hs_err_pid*
+
+# Build outputs
+.gradle/
+build/
+out/
+tmp/
+
+# Logs
+*.log
+logs/
+.lck
+*.lck
+
+# IDEs
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# Coverage / reports
+*.exec
+*.ec
+.jacoco/
+jacoco.exec
+coverage/
+
+# Environment files
+.env
+.env.*
+
+# Runtime PIDs and temp run artifacts
+/tmp/desm-*.pid
+

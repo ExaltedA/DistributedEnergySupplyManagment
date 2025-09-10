@@ -1,0 +1,18 @@
+syntax = "proto3";
+package desm.plant;
+option java_multiple_files = true;
+
+message Peer { string id = 1; string host = 2; int32 port = 3; }
+message ElectionToken { string reqId = 1; string bestPlantId = 2; double bestPrice = 3; }
+message Winner { string reqId = 1; string plantId = 2; double price = 3; int64 timestamp = 4; }
+message HelloRequest { Peer me = 1; repeated Peer all = 2; }
+message Ack {}
+
+service PlantService {
+  rpc Hello(HelloRequest) returns (Ack);
+  rpc Election(ElectionToken) returns (Ack);
+  rpc AnnounceWinner(Winner) returns (Ack);
+  rpc Exit(Peer) returns (Ack);
+}
+
+
