@@ -15,7 +15,6 @@ public class SlidingWindowBufferImpl implements Buffer {
     @Override
     public synchronized void addMeasurement(Measurement m) {
         measurements.add(m);
-        notifyAll();
     }
 
     @Override
